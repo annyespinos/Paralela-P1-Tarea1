@@ -1,0 +1,14 @@
+No tengo los tiempos porque no me ha dado tiempo perdon.
+Las sentencias de compilación y ejecución que he usado son:
+
+//compilado
+mpicc -o Tarea1 Tarea1_Ana.c -lm
+
+//ejecucion
+mpirun -np 5  Tarea1 lena4096x4096.raw 4096 4096  Media
+(media)
+
+
+//con la de 512x512
+//mpicc -o Tarea1 Tarea1_Ana.c -lm
+mpirun -np 5 ./Tarea1 512 ./lena512x512.raw 1
